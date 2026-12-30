@@ -1,0 +1,14 @@
+{
+    "id": "automatio",
+    "version": "1.0.0",
+    "name": "Automatio Research",
+    "description": "Research a question, draft or check a text and read a public page with the Automatio agent. The answer comes with its sources and can be saved as a draft post.",
+    "keywords": ["ai", "agent", "research", "draft", "writing", "sources", "automatio"],
+    "screenshots": ["resources/screen_1.png", "resources/screen_2.png"],
+    "homepage": "https://github.com/automatio-co/humhub-automatio",
+    "authors": [
+        { "name": "Automatio", "email": "support@automatio.ai", "homepage": "https://automatio.ai", "role": "Developer" }
+    ],
+    "licence": "MIT",
+    "humhub": { "minVersion": "1.18" }
+}
