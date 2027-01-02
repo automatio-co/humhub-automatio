@@ -14,13 +14,13 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - { php: "8.4", humhub: "1.19.6", workers: 4 }
-          - { php: "8.2", humhub: "1.18.9", workers: 1 } # the test server of PHP 8.2.37 crashes with more
+          - { php: "8.4", humhub: "1.19.6" }
+          - { php: "8.3", humhub: "1.18.9" } # the test server of PHP 8.2.37 crashes on its first page
     env:
       AUTOMATIO_BASE_URL: http://127.0.0.1:8099/api/v1
       HUMHUB_DB: mysql:host=127.0.0.1;dbname=humhub
       HUMHUB_DB_PASS: root
-      PHP_CLI_SERVER_WORKERS: ${{ matrix.workers }}
+      PHP_CLI_SERVER_WORKERS: 4
     steps:
       - uses: actions/checkout@v5
       - uses: shivammathur/setup-php@v2
